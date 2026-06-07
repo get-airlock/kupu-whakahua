@@ -1,0 +1,31 @@
+{
+  "language": "te reo Māori",
+  "iso639-3": "mri",
+  "note": "Open-syllable language: every syllable is V or CV and ends in a vowel. Vowels are PURE (never diphthongised the way English does). Stress is light and even; long vowels (macron) carry length, not a harder accent.",
+  "vowels": [
+    { "letter": "a", "ipa_short": "a", "ipa_long": "aː", "english_hint": "a in 'father' (short, clipped)", "long_form": "ā" },
+    { "letter": "e", "ipa_short": "ɛ", "ipa_long": "eː", "english_hint": "e in 'bed' / 'air' (pure, no 'ay' glide)", "long_form": "ē" },
+    { "letter": "i", "ipa_short": "i", "ipa_long": "iː", "english_hint": "ee in 'see' (short for i, held for ī)", "long_form": "ī" },
+    { "letter": "o", "ipa_short": "ɔ", "ipa_long": "oː", "english_hint": "aw in 'thought' / o in 'or' (no 'oh' glide)", "long_form": "ō" },
+    { "letter": "u", "ipa_short": "u", "ipa_long": "uː", "english_hint": "oo in 'boot' / 'put'", "long_form": "ū" }
+  ],
+  "consonants": [
+    { "letter": "h", "ipa": "h", "english_hint": "h in 'hat'" },
+    { "letter": "k", "ipa": "k", "english_hint": "k in 'skin' (unaspirated — no puff)" },
+    { "letter": "m", "ipa": "m", "english_hint": "m in 'man'" },
+    { "letter": "n", "ipa": "n", "english_hint": "n in 'net'" },
+    { "letter": "p", "ipa": "p", "english_hint": "p in 'spin' (unaspirated — softer than English p)" },
+    { "letter": "r", "ipa": "ɾ", "english_hint": "a single light tap of the tongue — close to the d in American 'ladder', NOT an English r" },
+    { "letter": "t", "ipa": "t", "english_hint": "t in 'stop' (unaspirated; tongue near the teeth)" },
+    { "letter": "w", "ipa": "w", "english_hint": "w in 'we'" },
+    { "letter": "ng", "ipa": "ŋ", "english_hint": "ng in 'singer' — ONE sound, never 'n + g'. It can start a word.", "digraph": true },
+    { "letter": "wh", "ipa": "ɸ", "english_hint": "a soft breath through nearly-closed lips — like blowing out a candle, NOT a hard English f", "digraph": true, "breath": true }
+  ],
+  "teaching_notes": [
+    "wh is the one most often said wrong: it is breath, not a hard f. Lips together, let air pass.",
+    "r is a quick tap, not held or rolled hard.",
+    "ng is a single nasal sound and can begin a word (e.g. ngā).",
+    "Keep every vowel clean and separate — Māori does not glide vowels together the way English does.",
+    "A macron (ā ē ī ō ū) means hold the vowel longer; it does not mean stress it harder."
+  ]
+}
